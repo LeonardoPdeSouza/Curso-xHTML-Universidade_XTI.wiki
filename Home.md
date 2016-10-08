@@ -4,7 +4,7 @@
 
 01 - Introdução
 
-02 - Estrutura Básica 
+[02 - Estrutura Básica](https://github.com/LeonardoPdeSouza/Curso-xHTML-Universidade_XTI/tree/master/Curso-XHTML-Universidade_XTI/WebContent/Aula_002-Estrutura_Basica) 
 
 03 - Cabeçalhos e Parágrafos
 
