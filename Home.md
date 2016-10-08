@@ -1,6 +1,6 @@
 # Curso on-line de XHTML da Universidade XTI 
 
-## Curso aborda os seguintes:
+## Curso aborda os seguintes temas:
 
 01 - Introdução
 
