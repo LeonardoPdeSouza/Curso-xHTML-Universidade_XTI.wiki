@@ -1,16 +1,49 @@
-Curso on-line de XHTML da Universidade XTI 
+# Curso on-line de XHTML da Universidade XTI 
 
-Curso aborda os seguintes:
-1. Introdução
+## Curso aborda os seguintes:
 
-01 - Introdução 
+01 - Introdução
 
 02 - Estrutura Básica 
 
-03 - Cabeçalhos e Parágrafos 
+03 - Cabeçalhos e Parágrafos
 
-04 - Elementos inline 
+04 - Elementos Inline
 
-05 - Cores 
+05 - Cores
 
-06 - Imagens 
+06 - Imagens
+
+07 - Edição de Imagens
+
+08 - Listas
+
+09 - Elementos de Bloco
+
+10 - Links Introdução
+
+11 - Links Relativos
+
+12 - Links Internos
+
+13 - Links Email, Call e Chat
+
+14 - Imagens Mapeadas
+
+15 - Divs e Spans
+
+16 - Tabelas Introdução
+
+17 - Tabelas th head foot
+
+18 - Formulário Controles
+
+19 - Formulário Acessibilidade
+
+20 - Caracteres Especiais & Encoding
+
+21 - W3C, Versões, HTML5
+
+22 - Doctypes e Validadores
+
+23 - Certificação
